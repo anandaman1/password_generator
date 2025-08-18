@@ -27,6 +27,7 @@ A simple and interactive password generator web app with the following features:
 - ✅ HTML
 - ✅ CSS
 - ✅ JavaScript
+- ✅ React.js
 
 ## 🖱️ How to Use
 
